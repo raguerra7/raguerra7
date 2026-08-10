@@ -2,12 +2,8 @@
   <img src="assets/w7-profile-banner.svg" alt="Rafael Guerra — Cloud and AI infrastructure, enterprise networking, and platform engineering" width="100%">
 </p>
 
-<h1 align="center">Rafael Guerra</h1>
-
-<h2 align="center">Solutions Engineer – Portfolio</h2>
-
 <p align="center">
-  Cloud & AI Infrastructure • Enterprise Networking • Platform Engineering
+  <strong>Building AI-ready infrastructure through architecture, automation, and practical engineering.</strong>
 </p>
 
 <p align="center">
@@ -27,56 +23,61 @@
 
 ## About
 
-I'm a Solutions Engineer focused on designing, modernizing, and automating enterprise infrastructure for the AI era.
+I'm a Solutions Engineer working at the intersection of data center infrastructure, enterprise networking, cloud platforms, and AI systems.
 
-My work centers on infrastructure architecture, automation, technical labs, and documentation across data center, cloud, AI, and platform environments.
+I design and modernize infrastructure, translate architecture into repeatable automation, and build practical labs and documentation that make complex systems easier to operate and evolve. My focus is connecting proven enterprise foundations with the platforms, networking, and operational practices required for AI-ready environments.
 
 <p>
   <a href="https://raguerra7.github.io/project-w7/"><img src="assets/w7-symbol.svg" alt="W7" width="38" align="left"></a>
-  This portfolio is built within <a href="https://raguerra7.github.io/project-w7/"><strong>W7</strong></a>, an engineering, technology, and education foundation guided by meaningful work, documented decisions, and long-term thinking.
+  <a href="https://raguerra7.github.io/project-w7/"><strong>W7</strong></a> is the operating foundation behind my engineering initiatives, technical labs, and knowledge systems. It provides shared principles for meaningful work, documented decisions, responsible AI use, and long-term thinking.
 </p>
 
 <br clear="left">
 
+## Current Focus
+
+- Designing infrastructure foundations for AI and accelerated-computing environments.
+- Connecting enterprise networking with Kubernetes, OpenShift, and modern platform operations.
+- Building reproducible infrastructure through Terraform, Ansible, Git, and documented engineering practices.
+- Developing W7 as the shared foundation for technical initiatives, labs, and knowledge systems.
+
 ## Core Expertise
 
-| AI Infrastructure | Cloud & Platform | Enterprise Networking |
-|---|---|---|
-| NVIDIA AI | Kubernetes | Cisco ACI |
-| GPU Infrastructure | Red Hat OpenShift | Cisco Nexus |
-| AI Networking | Platform Engineering | Cisco UCS |
-|  |  | VXLAN EVPN & SAN |
-
-| Infrastructure Automation | Virtualization | Operating Systems |
-|---|---|---|
-| Terraform | VMware | RHEL |
-| Ansible | Nutanix | Ubuntu |
-| Git |  |  |
+| Pillar | Scope |
+|---|---|
+| **AI Infrastructure** | NVIDIA AI, GPU infrastructure, AI networking, and accelerated-computing foundations |
+| **Cloud & Platforms** | Kubernetes, Red Hat OpenShift, platform engineering, and cloud operating models |
+| **Data Center & Networking** | Cisco ACI, Nexus, UCS, VXLAN EVPN, SAN, VMware, and Nutanix |
+| **Automation & Operations** | Terraform, Ansible, Git, Linux, technical labs, and operational documentation |
 
 ## Featured Infrastructure Projects
 
 <table>
   <tr>
-    <td width="60%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/raguerra7/aci-vm-terraform">Cisco ACI 3-Tier Application</a></h3>
-      <p>Terraform reference implementation for ACI tenants, EPGs, contracts, and VMware VMM integration.</p>
+      <p><strong>Active · Public</strong></p>
+      <p>Validated Terraform reference implementation for Cisco ACI tenants, application profiles, EPGs, contracts, and VMware VMM integration.</p>
       <p><code>Cisco ACI</code> <code>Terraform</code> <code>VMware</code></p>
     </td>
-    <td width="40%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/raguerra7/project-w7">W7 Foundation</a></h3>
-      <p>Operating foundation for engineering initiatives, governance, AI use, shared standards, and technical documentation.</p>
+      <p><strong>Active · Public</strong></p>
+      <p>Operating foundation for engineering initiatives, governance, responsible AI use, shared standards, and bilingual technical documentation.</p>
       <p><code>Governance</code> <code>Engineering</code> <code>Documentation</code></p>
     </td>
   </tr>
   <tr>
-    <td width="60%" valign="top">
+    <td width="50%" valign="top">
       <h3>W7 Home Lab</h3>
-      <p>Private infrastructure lab focused on OpenShift, networking, automation, observability, and platform operations.</p>
+      <p><strong>Active · Private Lab</strong></p>
+      <p>Hands-on environment for OpenShift, networking, automation, observability, and platform operations.</p>
       <p><code>OpenShift</code> <code>Linux</code> <code>Automation</code></p>
     </td>
-    <td width="40%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/raguerra7/clus-2023-devwks-3100">Cisco Live Reference Lab</a></h3>
-      <p>Historical Cisco Live 2023 DevNet Workshop lab covering Terraform and AWS infrastructure.</p>
+      <p><strong>Reference · Public</strong></p>
+      <p>Preserved Cisco Live 2023 DevNet Workshop material covering Terraform workflows and AWS infrastructure.</p>
       <p><code>Cisco Live</code> <code>Terraform</code> <code>AWS</code></p>
     </td>
   </tr>
@@ -84,13 +85,12 @@ My work centers on infrastructure architecture, automation, technical labs, and 
 
 ## Certifications
 
-- CCIE Data Center #69057
-- NVIDIA Certified Associate – AI Infrastructure
-- CCNP Enterprise
-- VMware
-- AWS Cloud Practitioner
-- CMNA
-- Red Hat
+| Level | Credentials |
+|---|---|
+| **Expert** | CCIE Data Center #69057 |
+| **Professional** | CCNP Enterprise |
+| **AI Infrastructure** | NVIDIA Certified Associate – AI Infrastructure |
+| **Cloud & Infrastructure** | AWS Cloud Practitioner, VMware, Red Hat, CMNA |
 
 ---
 
