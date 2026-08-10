@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cloud-ai-infrastructure-banner.png" alt="Cloud, AI infrastructure, enterprise networking, and platform engineering" width="100%">
+  <img src="assets/w7-profile-banner.svg" alt="Rafael Guerra — Cloud and AI infrastructure, enterprise networking, and platform engineering" width="100%">
 </p>
 
 <h1 align="center">Rafael Guerra</h1>
@@ -31,6 +31,13 @@ I'm a Solutions Engineer focused on designing, modernizing, and automating enter
 
 My work centers on infrastructure architecture, automation, technical labs, and documentation across data center, cloud, AI, and platform environments.
 
+<p>
+  <a href="https://raguerra7.github.io/project-w7/"><img src="assets/w7-symbol.svg" alt="W7" width="38" align="left"></a>
+  This portfolio is built within <a href="https://raguerra7.github.io/project-w7/"><strong>W7</strong></a>, an engineering, technology, and education foundation guided by meaningful work, documented decisions, and long-term thinking.
+</p>
+
+<br clear="left">
+
 ## Core Expertise
 
 | AI Infrastructure | Cloud & Platform | Enterprise Networking |
@@ -56,13 +63,18 @@ My work centers on infrastructure architecture, automation, technical labs, and 
       <p><code>Cisco ACI</code> <code>Terraform</code> <code>VMware</code></p>
     </td>
     <td width="40%" valign="top">
+      <h3><a href="https://github.com/raguerra7/project-w7">W7 Foundation</a></h3>
+      <p>Operating foundation for engineering initiatives, governance, AI use, shared standards, and technical documentation.</p>
+      <p><code>Governance</code> <code>Engineering</code> <code>Documentation</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="60%" valign="top">
       <h3>W7 Home Lab</h3>
       <p>Private infrastructure lab focused on OpenShift, networking, automation, observability, and platform operations.</p>
       <p><code>OpenShift</code> <code>Linux</code> <code>Automation</code></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="40%" valign="top">
       <h3><a href="https://github.com/raguerra7/clus-2023-devwks-3100">Cisco Live Reference Lab</a></h3>
       <p>Historical Cisco Live 2023 DevNet Workshop lab covering Terraform and AWS infrastructure.</p>
       <p><code>Cisco Live</code> <code>Terraform</code> <code>AWS</code></p>
@@ -84,4 +96,6 @@ My work centers on infrastructure architecture, automation, technical labs, and 
 
 <p align="center">
   <strong>Architecture first. Automation by design. Infrastructure ready for the AI era.</strong>
+  <br>
+  <sub><a href="https://raguerra7.github.io/project-w7/">Enjoy the Journey. With those you love.</a></sub>
 </p>

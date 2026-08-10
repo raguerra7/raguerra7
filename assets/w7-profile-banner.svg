@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">Rafael Guerra — Cloud and AI Infrastructure</title>
+  <desc id="desc">Professional profile banner endorsed by W7, using a restrained matte-black, white, and gold visual system.</desc>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1600" height="480" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1600" height="480" fill="#111111"/>
+    <rect width="1600" height="480" fill="url(#grid)"/>
+    <path d="M0 414H1600" stroke="#C8A45D" stroke-width="2"/>
+    <path d="M1120 0 890 480M1310 0l-230 480M1500 0l-230 480" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="28"/>
+
+    <g transform="translate(96 96) scale(3)">
+      <circle cx="48" cy="48" r="45" fill="#111111" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <path d="M20 19A40 40 0 1 1 61 86" fill="none" stroke="#C8A45D" stroke-width="5" stroke-linecap="round"/>
+      <path d="M35 86A40 40 0 0 1 12 35" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+      <path d="M22 31 35 66 48 46 59 65" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+      <path d="M50 30H76L57 74" fill="none" stroke="#C8A45D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+    </g>
+
+    <g font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      <text x="474" y="146" fill="#C8A45D" font-size="24" font-weight="700" letter-spacing="6">SOLUTIONS ENGINEER</text>
+      <text x="470" y="236" fill="#FFFFFF" font-size="72" font-weight="720" letter-spacing="-2">Rafael Guerra</text>
+      <text x="474" y="294" fill="#D7D7D7" font-size="28" font-weight="450">Cloud &amp; AI Infrastructure · Enterprise Networking</text>
+      <text x="474" y="338" fill="#D7D7D7" font-size="28" font-weight="450">Platform Engineering · Automation</text>
+      <text x="474" y="448" fill="#FFFFFF" fill-opacity="0.72" font-size="18" font-weight="600" letter-spacing="3">ENGINEERED WITHIN W7</text>
+    </g>
+  </g>
+</svg>
