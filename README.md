@@ -1,10 +1,25 @@
-# Rafael Guerra
+<h1 align="center">Rafael Guerra</h1>
 
-## Solutions Engineer – Portfolio
+<h2 align="center">Solutions Engineer – Portfolio</h2>
 
-Cloud & AI Infrastructure • Enterprise Networking • Platform Engineering
+<p align="center">
+  Cloud & AI Infrastructure • Enterprise Networking • Platform Engineering
+</p>
 
-CCIE Data Center #69057
+<p align="center">
+  <img alt="CCIE Data Center 69057" src="https://img.shields.io/badge/CCIE_Data_Center-%2369057-049FD9?style=for-the-badge&logo=cisco&logoColor=white">
+  <img alt="NVIDIA AI Infrastructure" src="https://img.shields.io/badge/NVIDIA-AI_Infrastructure-76B900?style=for-the-badge&logo=nvidia&logoColor=white">
+</p>
+
+<p align="center">
+  <img alt="Cisco" src="https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white">
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
+  <img alt="Red Hat OpenShift" src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white">
+  <img alt="VMware" src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white">
+  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white">
+  <img alt="Ansible" src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111">
+</p>
 
 ## About
 
