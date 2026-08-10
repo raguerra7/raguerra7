@@ -50,27 +50,22 @@ My work centers on infrastructure architecture, automation, technical labs, and 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="60%" valign="top">
       <h3><a href="https://github.com/raguerra7/aci-vm-terraform">Cisco ACI 3-Tier Application</a></h3>
       <p>Terraform reference implementation for ACI tenants, EPGs, contracts, and VMware VMM integration.</p>
       <p><code>Cisco ACI</code> <code>Terraform</code> <code>VMware</code></p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/raguerra7/nd">Nexus Dashboard Templates</a></h3>
-      <p>Reporting and automation assets for Nexus Dashboard infrastructure visibility.</p>
-      <p><code>Nexus Dashboard</code> <code>Automation</code> <code>Data Center</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/raguerra7/clus-2023-devwks-3100">Cisco Live Reference Lab</a></h3>
-      <p>Historical Cisco Live 2023 DevNet Workshop lab covering Terraform and AWS infrastructure.</p>
-      <p><code>Cisco Live</code> <code>Terraform</code> <code>AWS</code></p>
-    </td>
-    <td width="50%" valign="top">
+    <td width="40%" valign="top">
       <h3>W7 Home Lab</h3>
       <p>Private infrastructure lab focused on OpenShift, networking, automation, observability, and platform operations.</p>
       <p><code>OpenShift</code> <code>Linux</code> <code>Automation</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/raguerra7/clus-2023-devwks-3100">Cisco Live Reference Lab</a></h3>
+      <p>Historical Cisco Live 2023 DevNet Workshop lab covering Terraform and AWS infrastructure.</p>
+      <p><code>Cisco Live</code> <code>Terraform</code> <code>AWS</code></p>
     </td>
   </tr>
 </table>
