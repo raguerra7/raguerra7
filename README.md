@@ -23,6 +23,7 @@
   <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white">
   <img alt="Ansible" src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111">
+  <img alt="W7 Home Lab" src="https://img.shields.io/badge/W7-Home_Lab-18A8F2?style=flat-square">
 </p>
 
 ## About
@@ -68,6 +69,7 @@ My work centers on infrastructure architecture, automation, technical labs, and 
       <p><code>Cisco Live</code> <code>Terraform</code> <code>AWS</code></p>
     </td>
     <td width="50%" valign="top">
+      <img src="assets/w7-home-lab-mark.png" alt="W7 Home Lab identity" width="72" align="right">
       <h3>W7 Home Lab</h3>
       <p>Private infrastructure lab focused on OpenShift, networking, automation, observability, and platform operations.</p>
       <p><code>OpenShift</code> <code>Linux</code> <code>Automation</code></p>
